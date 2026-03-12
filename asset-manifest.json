@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/enrollment-ui-design/static/css/main.e6c13ad2.css",
+    "main.js": "/enrollment-ui-design/static/js/main.50b65e52.js",
+    "index.html": "/enrollment-ui-design/index.html",
+    "main.e6c13ad2.css.map": "/enrollment-ui-design/static/css/main.e6c13ad2.css.map",
+    "main.50b65e52.js.map": "/enrollment-ui-design/static/js/main.50b65e52.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e6c13ad2.css",
+    "static/js/main.50b65e52.js"
+  ]
+}
